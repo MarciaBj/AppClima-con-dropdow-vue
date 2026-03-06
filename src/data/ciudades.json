@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "nombre": "Santiago"
+    },
+    {
+        "id": 2,
+        "nombre": "Curacaví"
+    },
+    {
+        "id": 3,
+        "nombre": "Valparaiso"
+    },
+    {
+        "id": 4,
+        "nombre": "Temuco"
+    },
+    {
+        "id": 5,
+        "nombre": "Puerto Montt"
+    },
+    {
+        "id": 6,
+        "nombre": "Punta Arenas"
+    },
+    {
+        "id": 7,
+        "nombre": "Coquimbo"
+    },
+    {
+        "id": 9,
+        "nombre": "Valdivia"
+    },
+    {
+        "id": 10,
+        "nombre": "Puerto Natales"
+    },
+    {
+        "id": 11,
+        "nombre": "Los Andes"
+    },
+    {
+        "id": 12,
+        "nombre": "Chillan"
+    },
+    {
+        "id": 13,
+        "nombre": "Antofagasta"
+    },
+    {
+        "id": 14,
+        "nombre": "Curico"
+    },
+    {
+        "id": 15,
+        "nombre": "Talca"
+    }
+    
+]
